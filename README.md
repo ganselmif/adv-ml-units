@@ -29,3 +29,5 @@ Challenges:
 * [Challenge 1](./notebooks/AdvML_Challenge_2023_1_old.ipynb): An analytical perambulation around *FashionMNIST*
 
 * [Challenge 2](./AdvML_Challenge_2024_2_old.md): An empirical study on the learnability of functions by *NNs*
+
+* [Challenge 3](./notebooks/AdvML_Challenge_2026_3_Binarization.ipynb): **Binarizing** a neural network through an *inverse-designed* implicit bias
